@@ -58,7 +58,7 @@ public partial class Person
 
     public string? OtherLanguages { get; set; }
 
-    public int LastEditedBy { get; set; }
+    public int? LastEditedBy { get; set; }
 
     [InverseProperty("LastEditedByNavigation")]
     public virtual ICollection<BuyingGroup> BuyingGroups { get; set; } = new List<BuyingGroup>();

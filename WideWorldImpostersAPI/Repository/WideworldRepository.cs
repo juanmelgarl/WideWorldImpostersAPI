@@ -44,7 +44,7 @@ namespace WideWorldImpostersAPI.Repository
                 .Take(pagination.Pagesize)
                 .ToListAsync();
         }
-        public async Task<Country> GetforId(int id)
+        public async Task<Country?> GetforId(int id)
         {
             return await _dbcontext.Countries.FirstOrDefaultAsync(c => c.CountryId == id);
         }
