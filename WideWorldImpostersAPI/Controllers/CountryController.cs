@@ -68,7 +68,7 @@ namespace WideWorldImpostersAPI.Controllers
             try
             {
                 var nuevo = await _service.Crear(dto);
-                return CreatedAtAction(nameof(GetForId), new { id = nuevo.CountryId }, nuevo);
+                return CreatedAtAction(nameof(GetForId), new { id = nuevo?.CountryId }, nuevo);
 
             }
             catch (InvalidOperationException ex)
